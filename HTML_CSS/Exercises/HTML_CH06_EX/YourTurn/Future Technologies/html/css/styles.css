@@ -1,0 +1,92 @@
+/* CSS Reset */
+body,
+header,
+nav,
+main,
+footer,
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Style rules for body */
+body {
+  background-color: #eaf2f8;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+}
+
+/* Style rules for header */
+header {
+  background-color: #102a43;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  color: #36c5f0;
+  padding: 10px;
+}
+
+header h2 {
+  color: white;
+}
+
+/* Style rules for navigation */
+nav {
+  background-color: #176b87;
+  text-align: center;
+  padding: 15px;
+}
+
+nav p {
+  color: white;
+  font-weight: bold;
+}
+
+/* Style rules for main content */
+main {
+  background-color: white;
+  padding: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+main h2,
+main h3 {
+  color: #176b87;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+main p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+main img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+main ul {
+  margin-left: 30px;
+  line-height: 1.8;
+}
+
+/* Style rules for footer */
+footer {
+  background-color: #102a43;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

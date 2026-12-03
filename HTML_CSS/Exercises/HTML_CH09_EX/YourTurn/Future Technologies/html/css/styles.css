@@ -1,0 +1,265 @@
+/* CSS Reset */
+body,
+header,
+nav,
+main,
+footer,
+h1,
+h2,
+h3,
+p,
+ul,
+article,
+section,
+aside,
+figure,
+figcaption {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Style rules for body */
+body {
+  background-color: #eaf2f8;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+}
+
+/* Style rules for header */
+header {
+  background-color: #102a43;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  color: #36c5f0;
+  padding: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+header h2 {
+  color: white;
+}
+
+/* Style rules for navigation */
+nav {
+  background-color: #176b87;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 5px;
+  padding: 8px;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  border-radius: 5px;
+}
+
+/* Style rules for main content */
+main {
+  background-color: white;
+  padding: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+  min-height: 400px;
+}
+
+main h2,
+main h3 {
+  color: #176b87;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+main p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+main img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(16, 42, 67, 0.2);
+}
+
+main ul {
+  margin-left: 30px;
+  line-height: 1.8;
+}
+
+/* Style rules for homepage introduction */
+.home-intro {
+  text-align: center;
+  padding: 10px 15px 25px;
+}
+
+.home-intro img {
+  width: 550px;
+}
+
+/* Style rules for topic grid */
+.topic-grid,
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
+
+.topic-grid>h2,
+.about-grid>h2 {
+  grid-column: 1 / 4;
+}
+
+.topic-grid article,
+.about-grid article {
+  background-color: rgba(54, 197, 240, 0.12);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(16, 42, 67, 0.15);
+}
+
+.topic-grid article h3,
+.about-grid article h3 {
+  margin-top: 0;
+}
+
+/* Style rules for about page */
+.about-intro {
+  text-align: center;
+  padding: 10px 15px 20px;
+}
+
+.about-intro img {
+  width: 500px;
+}
+
+/* Style rules for contact form */
+.contact-form {
+  background-color: #eaf2f8;
+  padding: 25px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(16, 42, 67, 0.12);
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 650px;
+}
+
+.contact-form label {
+  color: #102a43;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #176b87;
+  border-radius: 5px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form input[type="submit"] {
+  width: 180px;
+  background-color: #176b87;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.contact-form input[type="submit"]:hover {
+  background-color: #102a43;
+}
+
+/* Style rules for contact note */
+.contact-note {
+  background-color: #102a43;
+  color: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 8px;
+}
+
+.contact-note h3,
+.contact-note p {
+  color: white;
+}
+
+/* Style rules for footer */
+footer {
+  background-color: #102a43;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Mobile viewport */
+@media screen and (max-width: 600px) {
+
+  header {
+    padding: 20px 10px;
+  }
+
+  header h1 {
+    font-size: 27px;
+  }
+
+  header h2 {
+    font-size: 16px;
+  }
+
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+
+  main {
+    padding: 18px;
+  }
+
+  .topic-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topic-grid>h2,
+  .about-grid>h2 {
+    grid-column: 1;
+  }
+
+  .contact-form {
+    padding: 18px;
+  }
+
+  .contact-form input[type="submit"] {
+    width: 100%;
+  }
+}

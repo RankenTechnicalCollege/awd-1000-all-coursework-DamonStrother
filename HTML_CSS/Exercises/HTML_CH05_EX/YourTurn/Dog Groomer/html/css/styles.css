@@ -1,0 +1,167 @@
+/*
+    Author: Damon Strother
+    Filename: styles.css
+*/
+
+/* CSS Reset */
+body,
+header,
+nav,
+main,
+footer,
+h1,
+h2,
+h3,
+h4,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Style rules for body */
+body {
+  background-color: #f5f5ee;
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #333333;
+}
+
+/* Style rules for header */
+header {
+  background-color: #d9ead3;
+  text-align: center;
+  padding: 15px;
+}
+
+header h1 {
+  color: #315b35;
+  font-family: 'Lora', serif;
+  font-size: 1.7em;
+  padding: 10px;
+}
+
+header h2 {
+  color: #52734d;
+  font-family: 'Lora', serif;
+  font-size: 1.1em;
+}
+
+.banner {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Style rules for navigation */
+nav {
+  background-color: #315b35;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #52734d;
+  border-radius: 8px;
+}
+
+/* Style rules for main content */
+main {
+  background-color: #f5f5ee;
+  padding: 15px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+main h2,
+main h3 {
+  color: #315b35;
+  font-family: 'Lora', serif;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+
+main h4 {
+  color: #52734d;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+main p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+main img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+main ul {
+  margin-left: 25px;
+  line-height: 1.8;
+}
+
+/* Hide nonessential content on mobile */
+.mobile-hide {
+  display: none;
+}
+
+/* Style rules for telephone link */
+.tel-link {
+  text-align: center;
+  font-size: 1.3em;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.tel-link a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Style rules for footer */
+footer {
+  background-color: #315b35;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Media query for larger screens */
+@media screen and (min-width: 600px) {
+
+  nav a {
+    display: inline-block;
+    padding: 12px 20px;
+  }
+
+  main {
+    padding: 25px;
+  }
+
+  header h1 {
+    font-size: 2.2em;
+  }
+
+  header h2 {
+    font-size: 1.4em;
+  }
+
+  .mobile-hide {
+    display: block;
+  }
+
+}

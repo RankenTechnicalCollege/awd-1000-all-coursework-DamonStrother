@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!--
+    Filename: contact.html
+-->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Future Technologies</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+  <!-- Header area -->
+  <header>
+    <h1>Contact Us</h1>
+    <h2>We Would Love to Hear From You!</h2>
+  </header>
+
+  <!-- Navigation area -->
+  <nav>
+    <div class="menu-icon" onclick="hamburger()">
+      &#9776;
+    </div>
+
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <!-- Main content -->
+  <main>
+
+    <section>
+      <h2>Get in Touch</h2>
+
+      <p>
+        Have a question or want to learn more about Future Technologies?
+        Use the form below to send us a message.
+      </p>
+    </section>
+
+    <section class="contact-form">
+      <h2>Send Us a Message</h2>
+
+      <form action="#" method="post">
+
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" name="subject">
+
+        <label for="message">Your Message:</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+      </form>
+    </section>
+
+    <aside class="contact-note">
+      <h3>Thank You for Visiting!</h3>
+      <p>
+        We appreciate your interest in Future Technologies.
+        We hope you enjoy exploring the technology that shapes tomorrow.
+      </p>
+    </aside>
+
+  </main>
+
+  <!-- Footer area -->
+  <footer>
+    <p>&copy; Copyright 2026 Future Technologies</p>
+  </footer>
+  <script src="scripts/script.js"></script>
+</body>
+
+</html>

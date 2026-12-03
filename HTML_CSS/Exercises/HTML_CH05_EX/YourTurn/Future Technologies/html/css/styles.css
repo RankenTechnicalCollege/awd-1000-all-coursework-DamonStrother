@@ -1,0 +1,131 @@
+/*
+    Filename: styles.css
+*/
+
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  background-color: #f0f4f8;
+  color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header styles */
+header {
+  background-color: #183153;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 2.5em;
+}
+
+header h2 {
+  font-size: 1.2em;
+  font-weight: normal;
+}
+
+/* Navigation styles */
+nav {
+  background-color: #245b91;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+}
+
+nav p {
+  font-weight: bold;
+}
+
+/* Main content styles */
+main {
+  background-color: #ffffff;
+  padding: 25px;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+main h2,
+main h3 {
+  color: #183153;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+
+main p {
+  margin-bottom: 15px;
+}
+
+/* Image styles */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+/* List styles */
+ul {
+  margin-left: 30px;
+  margin-bottom: 20px;
+}
+
+/* Footer styles */
+footer {
+  background-color: #183153;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Mobile viewport styles */
+@media screen and (max-width: 600px) {
+
+  header {
+    padding: 20px 10px;
+  }
+
+  header h1 {
+    font-size: 1.8em;
+  }
+
+  header h2 {
+    font-size: 1em;
+  }
+
+  nav {
+    padding: 10px;
+  }
+
+  nav p {
+    font-size: 0.85em;
+  }
+
+  main {
+    padding: 15px;
+    margin: 10px;
+  }
+
+  main h2 {
+    font-size: 1.4em;
+  }
+
+  main h3 {
+    font-size: 1.15em;
+  }
+
+  img {
+    width: 100%;
+  }
+
+}
