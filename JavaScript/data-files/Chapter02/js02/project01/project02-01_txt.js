@@ -2,10 +2,31 @@
       Chapter 2
       Project 02-01
 
-      Celsius <-> Farenheit Coverter
-      Author: 
+      Celsius <-> Fahrenheit Converter
+      Author: Damon Strother
       Date:   
 
       Filename: project02-01.js
  */
 
+// Function to convert Fahrenheit to Celsius
+function FahrenheitToCelsius(degree) {
+      return (degree - 32) / 1.8;
+}
+
+// Function to convert Celsius to Fahrenheit
+function CelsiusToFahrenheit(degree) {
+      return degree * 1.8 + 32;
+}
+
+// Convert Celsius to Fahrenheit
+document.getElementById("cValue").onchange = function () {
+      let cDegree = Number(document.getElementById("cValue").value);
+      document.getElementById("fValue").value = CelsiusToFahrenheit(cDegree);
+};
+
+// Convert Fahrenheit to Celsius
+document.getElementById("fValue").onchange = function () {
+      let fDegree = Number(document.getElementById("fValue").value);
+      document.getElementById("cValue").value = FahrenheitToCelsius(fDegree);
+};

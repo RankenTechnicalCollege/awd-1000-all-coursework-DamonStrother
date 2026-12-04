@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
    <!--
       JavaScript 7th Edition
       Chapter 1
       Hands-on Project 1-4
 
-      Author: 
-      Date:   
+      Author: Damon Strother
+      Date: 11/01/2026  
 
-      Filename: index.htm
+      Filename: index.html
    -->
-   <meta charset="utf-8" />
+   <meta charset="utf-8">
    <meta name="viewport" content="width=device-width,initial-scale=1.0">
    <title>Hands-on Project 1-4</title>
-   <link rel="stylesheet" href="styles.css" />
+   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
@@ -27,40 +28,44 @@
    <article>
       <h2>Shipping Address</h2>
       <form>
-      
+
          <fieldset id="addroptions">
             <legend><span>Choose an address</span></legend>
-            <label for="homeoption" id="homeaddr">
-               <div>Home</div>
-               <input type="radio" id="homeoption" name="shippingaddr" />
+            <label id="homeaddr">
+               <span>Home</span>
+               <input type="radio" id="homeoption" name="shippingaddr">
             </label>
-            <label for="workoption" id="workaddr">
-               <div>Work</div>
-               <input type="radio" id="workoption" name="shippingaddr" />
+            <label id="workaddr">
+               <span>Work</span>
+               <input type="radio" id="workoption" name="shippingaddr">
             </label>
          </fieldset>
-         
-         
-          <fieldset id="contactinfo">
-            <label for="street">
-              Street Address
-              <input type="text" id="street" />
+
+
+         <fieldset id="contactinfo">
+            <legend><span>Contact Information</span></legend>
+            <label>
+               Street Address
+               <input type="text" id="street">
             </label>
-            <label for="city">
-              City
-              <input type="text" id="city" />
+            <label>
+               City
+               <input type="text" id="city">
             </label>
-            <label for="state">
-              State
-              <input type="text" id="state" />
+            <label>
+               State
+               <input type="text" id="state">
             </label>
-            <label for="code">
-              Zip
-              <input type="text" id="code" />
+            <label>
+               Zip
+               <input type="text" id="code">
             </label>
-          </fieldset>
-          
-     </form>
+         </fieldset>
+
+         <button type="submit">Submit</button>
+
+      </form>
    </article>
 </body>
+
 </html>

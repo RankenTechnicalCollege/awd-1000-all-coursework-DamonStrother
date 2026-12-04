@@ -4,8 +4,8 @@
       Project 05-01
 
       Project to present an online quiz with a countdown clock
-      Author: 
-      Date:   
+      Author: Damon Strother
+      Date:   11/11/2026
 
       Filename: project05-01.js
 */
