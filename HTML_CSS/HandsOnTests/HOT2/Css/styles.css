@@ -1,38 +1,86 @@
-/* Global Styles */
+/* CSS Reset */
 
-body, header, nav, main, footer {
+body,
+header,
+nav,
+main,
+footer {
   margin: 0;
   padding: 0;
   border: 0;
 }
 
+
+/* Global Styles */
+
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #F4F4F4;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../images/restaurant.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #333333;
+    line-height: 1.6;
 }
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+.clear {
+  clear: both;
+}
+
+h2,
+h3,
+h4 {
+  color: #0A2342;
+}
+
+a {
+  transition: color 0.3s ease;
+}
+
 
 /* Header Styles */
 
 header {
   background-color: #0A2342;
   color: white;
-  padding: 20px;
+  padding: 25px;
   text-align: center;
+}
+
+header h1 {
+  font-size: 2.5em;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
 }
 
 nav ul {
   list-style-type: none;
+  padding: 0;
 }
 
 nav li {
-  display: inline;
-  margin: 10px;
+  display: inline-block;
+  margin: 10px 15px;
 }
 
 nav a {
   color: white;
   text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
 }
+
+nav a:hover {
+  color: #E8B86D;
+}
+
 
 /* Main Content Styles */
 
@@ -40,42 +88,140 @@ main {
   padding: 20px;
 }
 
+/* Hero Image Section */
+
 #hero {
-  color: black;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/superhero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
   text-align: center;
-  padding: 20px;
+  padding: 120px 20px;
+  border-radius: 10px;
 }
 
-#hero img {
-  width: 100%;
-  height: auto;
-  display: block;
+#hero h2 {
+  color: white;
+  font-size: 2.5em;
+}
+
+#hero p {
+  font-size: 1.2em;
+}
+
+
+/* About Us Section */
+
+#about {
+  padding: 30px;
+  margin: 20px 0;
+  background-color: white;
+  border-radius: 10px;
+  overflow: auto;
+}
+
+#about h3 {
+  font-size: 1.8em;
 }
 
 #about img {
   float: left;
-  width: 200px;
-  margin-right: 15px;
+  width: 250px;
+  margin: 0 20px 10px 0;
 }
 
-.clear {
-  clear: both;
+#about a {
+  color: #0A2342;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#about a:hover {
+  color: #C58B3A;
+}
+
+
+/* Menu Section */
+
+#menu-preview {
+  padding: 30px;
+  margin: 20px 0;
+  background-color: #EAEFF3;
+  border-radius: 10px;
+}
+
+#menu-preview h3 {
+  text-align: center;
+  font-size: 2em;
 }
 
 .menu-item {
-  border: 1px solid black;
-  padding: 10px;
-  margin: 10px;
+  border: 1px solid #D5DDE5;
+  padding: 20px;
+  margin: 20px 0;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+}
+
+.menu-item h4 {
+  font-size: 1.3em;
 }
 
 .menu-item span {
-  color: red;
+  color: #B7791F;
   font-weight: bold;
+  font-size: 1.1em;
+}
+
+
+/* Location Section */
+
+#location {
+  padding: 30px;
+  margin: 20px 0;
+  background-color: white;
+  border-radius: 10px;
+}
+
+#location h3 {
+  font-size: 1.8em;
 }
 
 #location iframe {
-  border: 0;
+  max-width: 100%;
+  border-radius: 8px;
 }
+
+
+/* Contact Section */
+
+#contact {
+  padding: 30px;
+  margin: 20px 0;
+  background-color: #EAEFF3;
+  border-radius: 10px;
+}
+
+#contact h3 {
+  font-size: 1.8em;
+}
+
+#contact a {
+  color: #0A2342;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  color: #C58B3A;
+}
+
 
 /* Footer Styles */
 
@@ -83,18 +229,9 @@ footer {
   background-color: #0A2342;
   color: white;
   text-align: center;
-  padding: 15px;
-}
-.tagline {
-  font-style: italic;
+  padding: 25px;
 }
 
-/* ============================= */
-/*        Footer Styles          */
-/* ============================= */
-
-footer {
-  background-color: #151E3D;
-  text-align: center;
-  color: #FFFFFF;
+footer p {
+  margin: 0;
 }
