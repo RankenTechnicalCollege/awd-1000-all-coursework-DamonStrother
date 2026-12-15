@@ -4,8 +4,8 @@
       Chapter case
 
       Order Form Code
-      Author: 
-      Date:   
+      Author: Damon Strother 
+      Date: 11/17/2026   
 
       Filename: js06a.js
  */

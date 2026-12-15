@@ -18,7 +18,7 @@ var heading = document.querySelector("#answer h2");
 //Function to display the first answer
 function ans1() {
   heading.style.display = "block";
-  answer.textContent = " Step back and observe the situation for a few minutes. Wait to see if a parent arrives. If the animal is in imediate danger from a predator or is in the road, remove the baby and bring to a rescue center.";
+  answer.textContent = " Step back and observe the situation for a few minutes. Wait to see if a parent arrives. If the animal is in immediate danger from a predator or is in the road, remove the baby and bring to a rescue center.";
 }
 
 //Function to display the second answer

@@ -16,19 +16,87 @@
 }
 
 /* reset rules */
-html, body, div, span, applet, object, iframe,
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
-a, abbr, acronym, address, big, cite, code,
-del, dfn, em, img, ins, kbd, q, s, samp,
-small, strike, strong, sub, sup, tt, var,
-b, u, i, center,
-dl, dt, dd, ol, ul, li,
-fieldset, form, label, legend,
-table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, embed, 
-figure, figcaption, footer, header, hgroup, 
-menu, nav, output, ruby, section, summary,
-time, mark, audio, video {
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
    margin: 0;
    padding: 0;
    border: 0;
@@ -38,8 +106,17 @@ time, mark, audio, video {
 }
 
 /* HTML5 display-role reset for older browsers */
-article, aside, details, figcaption, figure, 
-footer, header, hgroup, menu, nav, section {
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
    display: block;
 }
 
@@ -48,20 +125,24 @@ body {
    width: 960px;
    margin: 0 auto;
    font-family: "Muli", arial, helvetica, sans-serif;
-   background: rgb(117,192,62);
+   background: rgb(117, 192, 62);
    position: relative;
 }
 
-ol, ul {
+ol,
+ul {
    list-style: none;
 }
 
-blockquote, q {
+blockquote,
+q {
    quotes: none;
 }
 
-blockquote:before, blockquote:after,
-q:before, q:after {
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
    content: '';
    content: none;
 }
@@ -71,7 +152,8 @@ table {
    border-spacing: 0;
 }
 
-a:link, a:visited {
+a:link,
+a:visited {
    text-decoration: none;
    color: inherit;
 }
@@ -88,14 +170,14 @@ a:active {
 
 /* container */
 body div:first-child {
-   background: rgb(14,119,62);
+   background: rgb(14, 119, 62);
 }
 
 /* page header */
 header {
    text-transform: uppercase;
-   background: rgb(14,119,62);
-   color: rgb(227,198,32);
+   background: rgb(14, 119, 62);
+   color: rgb(227, 198, 32);
    font-size: 3.7em;
    letter-spacing: -3px;
 }
@@ -129,8 +211,8 @@ nav ul li {
    display: inline-block;
    padding: 7px 8px;
    margin: 0 3px;
-   background: rgb(116,191,68);
-   border: 5px solid rgb(116,191,68);
+   background: rgb(116, 191, 68);
+   border: 5px solid rgb(116, 191, 68);
    border-radius: 10px;
 }
 
@@ -140,7 +222,7 @@ nav ul li:last-child {
 }
 
 nav ul li:hover {
-   background: rgb(227,198,32);
+   background: rgb(227, 198, 32);
 }
 
 /* main content */
@@ -166,7 +248,7 @@ form {
 fieldset {
    margin: 10px;
    padding: 20px 10px 10px;
-   background: rgb(164,188,149);
+   background: rgb(164, 188, 149);
    position: relative;
    border-radius: 10px;
 }
@@ -196,7 +278,7 @@ label {
 aside {
    width: 258px;
    padding: 1em;
-   color: rgb(227,198,32);
+   color: rgb(227, 198, 32);
    height: 100%;
 }
 
@@ -217,7 +299,7 @@ footer {
    padding: 10px;
    clear: both;
    background: black;
-   color: rgb(227,198,32);
+   color: rgb(227, 198, 32);
 }
 
 footer p {

@@ -4,7 +4,7 @@
       Chapter Case
 
       Application to generate a slide show
-      Author: 
+      Author: Damon Strother
       Date:   
 
       Filename: js05.js

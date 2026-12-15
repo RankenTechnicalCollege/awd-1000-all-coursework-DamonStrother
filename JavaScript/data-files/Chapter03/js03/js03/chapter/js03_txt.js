@@ -4,7 +4,7 @@
 
      Tipton Turbines
      Program to display games results in a web table
-     Author: 
+     Author: Damon Strother
      Date:   
 
      Filename: js03.js

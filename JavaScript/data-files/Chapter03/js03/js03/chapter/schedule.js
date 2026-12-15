@@ -4,7 +4,7 @@
 
       Tipton Turbines
       Baseball Schedule Data
-      Author: 
+      Author: Damon Strother
       Date:   
 
       Filename: schedule.js

@@ -4,28 +4,11 @@
       Chapter case
 
       Order Form Code
-      Author: 
+      Author: Damon Strother
       Date:   
 
       Filename: js06b.js
  */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* ------- Luhn Algorithm used for Validating Credit Card Numbers   ----- */

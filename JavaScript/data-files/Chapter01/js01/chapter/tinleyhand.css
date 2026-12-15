@@ -18,19 +18,87 @@
 }
 
 /* reset rules */
-html, body, div, span, applet, object, iframe,
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
-a, abbr, acronym, address, big, cite, code,
-del, dfn, em, img, ins, kbd, q, s, samp,
-small, strike, strong, sub, sup, tt, var,
-b, u, i, center,
-dl, dt, dd, ol, ul, li,
-fieldset, form, label, legend,
-table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, embed, 
-figure, figcaption, footer, header, hgroup, 
-menu, nav, output, ruby, section, summary,
-time, mark, audio, video {
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
    margin: 0;
    padding: 0;
    border: 0;
@@ -40,8 +108,17 @@ time, mark, audio, video {
 }
 
 /* HTML5 display-role reset for older browsers */
-article, aside, details, figcaption, figure, 
-footer, header, hgroup, menu, nav, section {
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
    display: block;
 }
 
@@ -50,19 +127,23 @@ body {
    max-width: 960px;
    background: white;
    margin: 0 auto;
-   font-family: Verdana, Geneva, sans-serif; 
+   font-family: Verdana, Geneva, sans-serif;
 }
 
-ol, ul {
+ol,
+ul {
    list-style: none;
 }
 
-blockquote, q {
+blockquote,
+q {
    quotes: none;
 }
 
-blockquote:before, blockquote:after,
-q:before, q:after {
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
    content: '';
    content: none;
 }
@@ -72,7 +153,8 @@ table {
    border-spacing: 0;
 }
 
-a:link, a:visited {
+a:link,
+a:visited {
    text-decoration: none;
    color: inherit;
 }
@@ -89,7 +171,7 @@ a:active {
 
 /* container */
 #container {
-   background: rgb(50,34,99);
+   background: rgb(50, 34, 99);
    max-width: 100%;
    overflow: hidden;
    position: relative;
@@ -97,11 +179,11 @@ a:active {
 
 /* page header */
 header {
-   background: rgb(50,34,99);
+   background: rgb(50, 34, 99);
    max-width: 100%;
    overflow: hidden;
    font-family: 'Lily Script One', cursive;
-   color: rgb(13,177,75);
+   color: rgb(13, 177, 75);
    font-size: 36px;
    text-align: center;
    vertical-align: middle;
@@ -113,8 +195,9 @@ header h1 {
    margin: 0 auto;
 }
 
-header #logo1, header #logo2 {
-   display: none;   
+header #logo1,
+header #logo2 {
+   display: none;
 }
 
 header #logo3 {
@@ -127,20 +210,20 @@ header #logo3 {
 
 /* navigation */
 nav {
-   background: rgb(50,34,99);
+   background: rgb(50, 34, 99);
    overflow: hidden;
    font-size: 14px;
 }
 
 nav ul {
    text-align: center;
-   border-bottom: 1px solid rgb(164,191,150);
+   border-bottom: 1px solid rgb(164, 191, 150);
 }
 
 nav ul li {
    display: inline-block;
    padding: 5px 15px;
-   background: rgb(164,191,150);
+   background: rgb(164, 191, 150);
    margin-top: 3px;
    -moz-border-radius-topleft: 7px;
    -moz-border-radius-topright: 7px;
@@ -151,12 +234,12 @@ nav ul li {
 }
 
 nav ul #currentpage {
-   background: rgb(13,177,75);
+   background: rgb(13, 177, 75);
 }
 
 /* sidebar */
 aside {
-   background: rgb(50,34,99);
+   background: rgb(50, 34, 99);
    max-width: 100%;
    overflow: hidden;
 }
@@ -170,13 +253,13 @@ aside ul li {
    padding: 6px;
    font-size: 12px;
    display: inline-block;
-   background: rgb(13,177,75);
-   border: 1px solid rgb(13,177,75);
+   background: rgb(13, 177, 75);
+   border: 1px solid rgb(13, 177, 75);
 }
 
 aside ul li:hover {
-   color: rgb(164,191,150);
-   background: rgb(50,34,99);
+   color: rgb(164, 191, 150);
+   background: rgb(50, 34, 99);
 }
 
 /* main content */
@@ -198,17 +281,17 @@ article figure img {
 
 article figure figcaption p {
    font-size: 16px;
-   color: rgb(164,191,150);
+   color: rgb(164, 191, 150);
    padding: 10px 0;
 }
 
 article figure figcaption p a:link {
-   color: rgb(13,177,75);
+   color: rgb(13, 177, 75);
 }
 
 /* footer */
 footer {
-   background: rgb(164,191,150);
+   background: rgb(164, 191, 150);
    max-width: 100%;
    overflow: hidden;
    font-size: 12px;
