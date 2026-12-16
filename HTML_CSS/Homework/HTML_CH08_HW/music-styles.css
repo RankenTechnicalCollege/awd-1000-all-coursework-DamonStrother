@@ -1,0 +1,142 @@
+/* General Styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+/* Header */
+
+header h1 {
+    color: #4caf50;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Main Content */
+
+main {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* Form Controls */
+
+form > label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f8f8f8;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Fieldsets */
+
+fieldset {
+    margin: 0 0 22px;
+    padding: 24px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #f8f8f8;
+}
+
+legend {
+    padding: 0 8px;
+    font-weight: bold;
+}
+
+/* Radio Buttons and Checkboxes */
+
+.choices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.choices label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #4caf50;
+}
+
+/* Submit and Reset Buttons */
+
+.buttons {
+    text-align: center;
+    margin-top: 18px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    border: none;
+    border-radius: 5px;
+    padding: 13px 26px;
+    margin: 0 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: #4caf50;
+}
+
+input[type="reset"] {
+    background-color: #f44336;
+}
+
+input[type="submit"]:hover {
+    background-color: #388e3c;
+}
+
+input[type="reset"]:hover {
+    background-color: #d32f2f;
+}
+
+/* Confirmation Message */
+
+#message {
+    text-align: center;
+    color: green;
+}
+
+/* Mobile Media Query */
+
+@media screen and (max-width: 480px) {
+
+    .choices {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    fieldset {
+        padding: 16px;
+    }
+}

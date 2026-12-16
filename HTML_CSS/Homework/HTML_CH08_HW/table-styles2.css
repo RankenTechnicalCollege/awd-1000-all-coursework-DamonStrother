@@ -1,0 +1,65 @@
+/* Body Styles */
+
+body {
+    background-color: white;
+    font-family: "Times New Roman", serif;
+}
+
+/* Header Styles */
+
+h1 {
+    text-align: center;
+    font-size: 24px;
+}
+
+/* Table Styles */
+
+table {
+    border-collapse: collapse;
+    border: 2px solid black;
+    margin: 20px auto;
+}
+
+/* Table Headings and Data Cells */
+
+th, td {
+    border: 1px solid black;
+    padding: 5px 10px;
+    text-align: left;
+}
+
+/* Yellow Table Headings */
+
+thead th {
+    background-color: #ffff00;
+    font-weight: bold;
+}
+
+/* Department Headings */
+
+tbody th {
+    background-color: white;
+    vertical-align: top;
+    font-weight: bold;
+}
+
+/* Yellow Employee Rows */
+
+.yellow td {
+    background-color: #ffff00;
+}
+
+/* Years of Service */
+
+td:last-child {
+    text-align: right;
+}
+
+/* Yellow Total Row */
+
+tfoot th,
+tfoot td {
+    background-color: #ffff00;
+    font-weight: bold;
+    text-align: right;
+}

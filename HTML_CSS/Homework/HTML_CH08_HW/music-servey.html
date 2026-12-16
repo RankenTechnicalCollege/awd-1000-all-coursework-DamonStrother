@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Damon Strother -->
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Survey</title>
+  <link rel="stylesheet" href="music-styles.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Music Survey</h1>
+  </header>
+
+  <main>
+
+    <form id="musicSurvey">
+
+      <!-- Personal Information -->
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name" required>
+
+      <label for="email">E-Mail:</label>
+      <input type="email" name="email" id="email" required>
+
+      <!-- Favorite Music Genre -->
+      <fieldset>
+        <legend>Select your favorite music genre</legend>
+
+        <div class="choices">
+
+          <div>
+            <label><input type="radio" name="genre" value="rock"> Rock</label>
+            <label><input type="radio" name="genre" value="pop"> Pop</label>
+            <label><input type="radio" name="genre" value="hiphop"> Hip Hop</label>
+            <label><input type="radio" name="genre" value="electronic"> Electronic</label>
+            <label><input type="radio" name="genre" value="jazz"> Jazz</label>
+          </div>
+
+          <div>
+            <label><input type="radio" name="genre" value="classical"> Classical</label>
+            <label><input type="radio" name="genre" value="country"> Country</label>
+            <label><input type="radio" name="genre" value="rnb"> R&amp;B</label>
+            <label><input type="radio" name="genre" value="other"> Other</label>
+          </div>
+
+        </div>
+      </fieldset>
+
+      <!-- Music Streaming Services -->
+      <fieldset>
+        <legend>Select the music services you use (one or more)</legend>
+
+        <div class="choices">
+
+          <div>
+            <label><input type="checkbox" name="service_spotify" value="spotify"> Spotify</label>
+            <label><input type="checkbox" name="service_applemusic" value="applemusic"> Apple Music</label>
+            <label><input type="checkbox" name="service_amazonmusic" value="amazonmusic"> Amazon Music</label>
+            <label><input type="checkbox" name="service_youtube" value="youtube"> YouTube Music</label>
+            <label><input type="checkbox" name="service_siriusxm" value="siriusxm"> SiriusXM</label>
+            <label><input type="checkbox" name="service_tidal" value="tidal"> TIDAL</label>
+          </div>
+
+          <div>
+            <label><input type="checkbox" name="service_qobuz" value="qobuz"> Qobuz</label>
+            <label><input type="checkbox" name="service_pandora" value="pandora"> Pandora</label>
+            <label><input type="checkbox" name="service_iheart" value="iheart"> iHeart Radio</label>
+            <label><input type="checkbox" name="service_deezer" value="deezer"> Deezer</label>
+            <label><input type="checkbox" name="service_soundcloud" value="soundcloud"> SoundCloud</label>
+            <label><input type="checkbox" name="service_other" value="other"> Other</label>
+          </div>
+
+        </div>
+      </fieldset>
+
+      <!-- Select Box -->
+      <label for="purpose">What does music do for you?</label>
+
+      <select name="purpose" id="purpose" size="3">
+        <option value="relax">Relax</option>
+        <option value="motivate">Motivate</option>
+        <option value="focus">Focus</option>
+        <option value="reflect">Reflect</option>
+        <option value="entertain">Entertain</option>
+      </select>
+
+      <!-- Textarea -->
+      <label for="song">
+        What's your favorite song and what does it mean to you?
+      </label>
+
+      <textarea name="song" id="song" cols="60" rows="3"></textarea>
+
+      <!-- Submit and Reset Buttons -->
+      <div class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+
+      <p id="message" role="status"></p>
+
+    </form>
+
+  </main>
+
+  <footer>
+    <p>Damon Strother</p>
+    <p>
+      <a href="mailto:Dstrotherinquiries@gmail.com">
+        Dstrotherinquiries@gmail.com
+      </a>
+    </p>
+  </footer>
+
+<script src="script.js" defer></script>
+
+</body>
+
+</html>
