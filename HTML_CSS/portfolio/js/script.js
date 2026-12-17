@@ -1,3 +1,10 @@
+/*
+    Name: Damon Strother
+    File: script.js
+    Date: 11/06/2026
+*/
+
+
 "use strict";
 
 // Reveal sections as they enter the screen
@@ -42,46 +49,6 @@ window.addEventListener("scroll", updateScrollProgress, {
 
 updateScrollProgress();
 
-// Typing effect in the home section
-const typingText = document.getElementById("typing-text");
-const typingWords = ["web experiences.", "responsive websites.", "software solutions."];
-let wordIndex = 0;
-let letterIndex = 0;
-let deleting = false;
-
-function typeText() {
-    if (!typingText) {
-        return;
-    }
-
-    const currentWord = typingWords[wordIndex];
-
-    if (deleting) {
-        letterIndex--;
-    } else {
-        letterIndex++;
-    }
-
-    typingText.textContent = currentWord.substring(0, letterIndex);
-
-    let typingSpeed = deleting ? 45 : 90;
-
-    if (!deleting && letterIndex === currentWord.length) {
-        deleting = true;
-        typingSpeed = 1300;
-    } else if (deleting && letterIndex === 0) {
-        deleting = false;
-        wordIndex = (wordIndex + 1) % typingWords.length;
-        typingSpeed = 400;
-    }
-
-    window.setTimeout(typeText, typingSpeed);
-}
-
-if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    typeText();
-}
-
 // Close the mobile navigation after a section link is selected
 const navLinks = document.querySelectorAll("#mainNav .nav-link");
 const navMenu = document.getElementById("mainNav");
@@ -94,3 +61,17 @@ navLinks.forEach(function (link) {
         }
     });
 });
+
+// Show the Jotform iframe only after its placeholder ID has been replaced
+const jotformFrame = document.querySelector(".jotform-frame");
+const jotformPlaceholder = document.querySelector(".jotform-placeholder");
+
+if (jotformFrame && jotformFrame.src.includes("YOUR_JOTFORM_FORM_ID")) {
+    jotformFrame.hidden = true;
+} else if (jotformFrame) {
+    jotformFrame.hidden = false;
+
+    if (jotformPlaceholder) {
+        jotformPlaceholder.hidden = true;
+    }
+}
