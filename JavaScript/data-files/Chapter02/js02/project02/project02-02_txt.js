@@ -9,16 +9,20 @@
       Filename: project02-02.js
  */
 
-function verifyForm() {
-      let name = document.getElementById("name").value;
-      let email = document.getElementById("email").value;
-      let phone = document.getElementById("phone").value;
+'use strict';
 
-      if (name && email && phone) {
-            window.alert("Thank you!");
-      } else {
-            window.alert("Please fill in all fields");
-      }
+// Function to verify the form
+function verifyForm() {
+  let name = document.getElementById('name').value;
+  let email = document.getElementById('email').value;
+  let phone = document.getElementById('phone').value;
+
+  if (name !== '' && email !== '' && phone !== '') {
+    window.alert('Thank you!');
+  } else {
+    window.alert('Please fill in all fields');
+  }
 }
 
-document.getElementById("submit").addEventListener("click", verifyForm);
+// Add click event to submit button
+document.getElementById('submit').addEventListener('click', verifyForm);

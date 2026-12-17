@@ -26,39 +26,56 @@ let timeLeft = quizTime;
 
 // Declare the ID for timed commands
 // and the node list for questions
+let timeID;
+let questionList = document.querySelectorAll("div#quiz input");
 
+// Start the quiz
+startQuiz.onclick = function() {
+   timeLeft = quizTime;
+   quizClock.value = timeLeft;
 
+   for (let i = 0; i < questionList.length; i++) {
+      questionList[i].classList.remove("wronganswer");
+   }
 
+   overlay.className = "showquiz";
+   timeID = setInterval(countdown, 1000);
+};
 
+// Function to count down the quiz time
+function countdown() {
+   if (timeLeft === 0) {
+      clearInterval(timeID);
 
+      let totalCorrect = checkAnswers();
 
+      if (totalCorrect === correctAnswers.length) {
+         alert("Congratulations! You got 100%!");
+      } else {
+         alert("You got " + (correctAnswers.length - totalCorrect) + " incorrect answers.");
 
+         timeLeft = quizTime;
+         quizClock.value = timeLeft;
+         overlay.className = "hidequiz";
+      }
 
-
-
-
-
-
-
-
-
-
-
-
-
+   } else {
+      timeLeft--;
+      quizClock.value = timeLeft;
+   }
+}
 
 /*------------- Function to check the student answers ----------------*/
 function checkAnswers() {
    let correctCount = 0;
-   
+
    for (let i = 0; i < questionList.length; i++) {
       if (questionList[i].value === correctAnswers[i]) {
          correctCount++;
          questionList[i].className = "";
       } else {
          questionList[i].className = "wronganswer";
-      }      
+      }
    }
    return correctCount;
 }
-

@@ -35,12 +35,12 @@ window.addEventListener("load", playConcentration)
 // Function that scrambles the order of the tiles within the board
 function scrambleTiles() {
    for (let i = 0; i <= allTiles.length; i++) {
-      
+
       // Random index integer from 0 to the number of tiles minus 1
-      let randomIndex = Math.floor(allTiles.length*Math.random());
-      
+      let randomIndex = Math.floor(allTiles.length * Math.random());
+
       // Randomly insert a tile before the current tile in the loop
-      board.insert(board.children[i], board.children[randomIndex]);      
+      board.insert(board.children[i], board.children[randomIndex]);
    }
 }
 
@@ -49,14 +49,14 @@ function scrambleTiles() {
 function playConcentration() {
    // Create event handlers for all tiles in the game board
    for (let i = 0; i < allTiles.length; i++) {
-      
+
       // Run when a tile is clicked
-      allTiles[i].onclick = function() {
+      allTiles[i].onclick = function () {
          // Test to see if the back of the tile is displayed
          if (This.lastElementChild.className = "back") {
-            
-            tilesFlipped++;  // increase the flip count by 1
-            
+
+            tilesFlipped++; // increase the flip count by 1
+
             if (tilesFlipped = 1) {
                // if this is the first tile clicked then flip it
                firstFlipped = This;
@@ -70,21 +70,19 @@ function playConcentration() {
             }
          }
       }
-   }  
-   
+   }
+
    /* Function to flip the two tiles if they don't match */
    function flipBack() {
       // test to determine whether the tile images don't match
-      if (firstFlipped.lastElementChild.src !== secondFlipped.lastElementChild.src) {   
-         
+      if (firstFlipped.lastElementChild.src !== secondFlipped.lastElementChild.src) {
+
          // if they don't match, then flip each one
          firstFlipped.appendChild(firstFlipped.firstElementChild);
          secondFlipped.appendChild(secondFlipped.firstElementChild);
       }
-      
+
       // Reset the tiles flipped counter to zero
       titlesFlipped = 0;
-   }   
+   }
 }
-
-

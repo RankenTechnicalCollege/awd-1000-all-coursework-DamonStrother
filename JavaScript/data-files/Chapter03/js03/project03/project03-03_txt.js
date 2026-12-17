@@ -3,7 +3,7 @@
       Project 03-03
 
       Application to generate a movie list
-      Author: 
+      Author: Damon Strother 
       Date:   
 
       Filename: project03-03.js
@@ -57,4 +57,19 @@ links[7] = "https://www.imdb.com/title/tt0050083/?ref_=adv_li_tt";
 links[8] = "https://www.imdb.com/title/tt1375666/?ref_=adv_li_tt";
 links[9] = "https://www.imdb.com/title/tt0137523/?ref_=adv_li_tt";
 
+let htmlCode = "";
 
+// Create the movie table
+for (let i = 0; i < titles.length; i++) {
+   htmlCode += "<tr>";
+   htmlCode += "<td><a href='" + links[i] + "' target='_blank'>" + titles[i] + "</a></td>";
+   htmlCode += "<td>" + summaries[i] + "</td>";
+   htmlCode += "<td>" + ratings[i] + "</td>";
+   htmlCode += "</tr>";
+}
+
+// Reference the table body
+let tableBody = document.getElementsByTagName("tbody")[0];
+
+// Display the movie information
+tableBody.innerHTML = htmlCode;
