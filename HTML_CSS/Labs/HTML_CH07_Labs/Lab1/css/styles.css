@@ -208,7 +208,9 @@ figcaption {
 #piano,
 #guitar,
 #violin {
-    margin: 0 2%;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
     padding: 2%;
 }
 
@@ -228,15 +230,23 @@ figcaption {
 
 /* Style rules for lesson grid */
 
-.lesson-grid {
-    display: block;
+.lesson-grid,
+main:has(> #piano):has(> #guitar):has(> #violin) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
     padding: 2%;
 }
 
-.lesson-grid img {
+main:has(> #piano)>#info {
+    grid-column: 1 / -1;
+}
+
+.lesson-grid img,
+#piano img,
+#guitar img,
+#violin img {
     width: 100%;
-    height: 230px;
-    object-fit: cover;
     margin-bottom: 3%;
 }
 
@@ -526,10 +536,9 @@ print {
 
     /* Tablet Viewport: Lesson grid */
 
-    .lesson-grid {
-        display: grid;
+    .lesson-grid,
+    main:has(> #piano):has(> #guitar):has(> #violin) {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 2%;
     }
 
 
@@ -600,17 +609,9 @@ print {
 
     /* Desktop Viewport: Lesson grid */
 
-    .lesson-grid {
+    .lesson-grid,
+    main:has(> #piano):has(> #guitar):has(> #violin) {
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 2%;
-    }
-
-    #piano,
-    #guitar,
-    #violin {
-        width: 29%;
-        float: left;
-        margin: 0 2%;
     }
 
 
@@ -704,4 +705,59 @@ print {
         color: #000;
     }
 
+}
+
+/* Responsive lesson layout */
+
+.lesson-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.lesson-grid > div {
+    flex: 1 1 100%;
+    min-width: 0;
+    width: auto;
+    float: none;
+    margin: 0;
+    padding: 0;
+}
+
+.lesson-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Tablet Viewport */
+@media screen and (min-width: 550px) {
+
+    .lesson-grid > div {
+        flex: 0 0 calc((100% - 20px) / 2);
+    }
+
+}
+
+/* Desktop Viewport */
+@media screen and (min-width: 769px) {
+
+    .lesson-grid > div {
+        flex: 0 0 calc((100% - 40px) / 3);
+    }
+
+}
+
+/* Style rules for lesson images */
+
+.lesson-grid img,
+#piano img,
+#guitar img,
+#violin img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    display: block;
 }

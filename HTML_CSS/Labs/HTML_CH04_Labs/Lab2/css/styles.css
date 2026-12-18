@@ -27,29 +27,26 @@ img {
 
 /* Style rules for navigation area */
 
-nav {
+@media screen and (max-width: 600px) {
+
+    nav {
     background-color: #3b342f;
+    }
+
+    nav ul {
+    flex-direction: column;
+    }
+
+    nav li {
+    width: 100;
+    border-bottom: 1px solid #f6eee4
+    }
+
+    nav li a {
+    padding: 12px;
+    }
 }
 
-nav ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    text-align: center;
-}
-
-nav li {
-    display: inline-block;
-}
-
-nav li a {
-    display: block;
-    color: white;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: bold;
-    padding: 8px 25px;
-    text-decoration: none;
-}
 
 
 /* Style rules for main content */

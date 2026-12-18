@@ -34,6 +34,10 @@ img {
     display: none;
 }
 
+.mobile {
+    display: block;
+}
+
 /* Style rules for header content */
 header {
     text-align: center;
@@ -96,7 +100,17 @@ main h3 {
 #piano,
 #guitar,
 #violin {
+    width: 96%;
     margin: 0 2%;
+    float: none;
+}
+
+#piano img,
+#guitar img,
+#violin img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
 }
 
 /* Style rules for info section */
@@ -187,9 +201,27 @@ footer a {
         padding: 0.25em 0.5em;
     }
 
+    nav li:last-child {
+        border-right: none;
+    }
+
+    /* Tablet Viewport: Style rules for piano, guitar, and violin */
+    #piano,
+    #guitar,
+    #violin {
+        width: 46%;
+        float: left;
+        margin: 0 2%;
+    }
+
+    #violin {
+        clear: left;
+    }
+
     /* Tablet Viewport: Style rule for map */
     .map {
         width: 500px;
+        max-width: 95%;
         height: 450px;
     }
 }
@@ -223,6 +255,10 @@ footer a {
         width: 29%;
         float: left;
         margin: 0 2%;
+    }
+
+    #violin {
+        clear: none;
     }
 }
 
